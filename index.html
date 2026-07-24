@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Special Surprise For You ❤️✨</title>
+
+  <!-- External Linked CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Floating Background Emojis -->
+  <div class="floating-container" id="floatingBg">
+    <span class="floating item-1">🌸</span>
+    <span class="floating item-2">🦋</span>
+    <span class="floating item-3">🧸</span>
+    <span class="floating item-4">🐼</span>
+    <span class="floating item-5">💖</span>
+    <span class="floating item-6">✨</span>
+    <span class="floating item-7">🌺</span>
+    <span class="floating item-8">🎈</span>
+    <span class="floating item-9">💫</span>
+    <span class="floating item-10">🎀</span>
+  </div>
+
+  <!-- Page 0: Password Lock -->
+  <section id="page-password" class="page active">
+    <div class="card glass">
+      <div class="header-emojis">🔐✨💖</div>
+      <div class="lock-icon">🔒</div>
+      <h1>Secret Surprise ❤️</h1>
+      <p>Enter the secret passcode to unlock your surprise 🎁✨</p>
+      
+      <div class="input-group">
+        <input type="password" id="passInput" placeholder="Enter password... 🔑" autocomplete="off">
+        <button id="unlockBtn">Unlock ✨🔑</button>
+      </div>
+      <p id="passError" class="error-msg hidden">❌ Incorrect passcode! Try again 😊💖</p>
+      
+      <div class="footer-emojis">🧸🐼🌸🎀✨🧸🐼🌸🎀✨</div>
+    </div>
+  </section>
+
+  <!-- Page 1: Countdown -->
+  <section id="page-countdown" class="page hidden">
+    <div class="countdown-wrapper">
+      <div class="top-emojis">🎉🎊✨💫</div>
+      <h2 id="countdownText">Get Ready! 🥰</h2>
+      <div id="countdownNumber" class="circle-timer">3</div>
+      <div class="bottom-emojis">🎈💖🌸🧸</div>
+    </div>
+  </section>
+
+  <!-- Page 2: Wishing Wishes -->
+  <section id="page-wishes" class="page hidden">
+    <div class="card glass">
+      <div class="header-emojis">👑✨🌸👑</div>
+      <h1 class="script-title">For The Most Amazing Person 🥰❤️</h1>
+      
+      <p class="wish-text">
+        ✨ Every single day is brighter with your lovely smile! 😊 You bring so much warm magic, laughter, and pure happiness into this world. 🌸💖
+      </p>
+      
+      <p class="wish-text">
+        🧸 I hope this little webpage brings a soft, genuine smile to your face today. You deserve all the joy and love in the universe! 🦋🎉💫
+      </p>
+
+      <div class="decorative-banner">💖 🐼 🌺 🧸 🎈 🎀 💫</div>
+
+      <div class="nav-buttons">
+        <button class="nav-btn next-btn" data-next="page-photos">Next: Memories 📸✨</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 3: Photo Cards / Gallery -->
+  <section id="page-photos" class="page hidden">
+    <div class="card glass">
+      <div class="header-emojis">📸✨💖🌸</div>
+      <h1 class="script-title">something special 🖼️✨</h1>
+      <p>Here are a few special things i think you like! 🥰👇</p>
+
+      <div class="photo-gallery">
+        <div class="photo-card">
+          <div class="photo-emoji-badge">😊💖</div>
+          <div class="photo-frame">
+            <img src="flower.jpeg" alt="Memory 1">
+          </div>
+          <p class="caption">Your Radiant Smile 😊✨</p>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-emoji-badge">🌸🧸</div>
+          <div class="photo-frame">
+            <img src="image1.jpeg" alt="Memory 2">
+          </div>
+          <p class="caption">Precious smiles 🌸💖</p>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-emoji-badge">🦋🎉</div>
+          <div class="photo-frame">
+            <img src="image2.jpeg" alt="Memory 3">
+          </div>
+          <p class="caption">Blue magic 💖✨</p>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-emoji-badge">💫🐼</div>
+          <div class="photo-frame">
+            <img src="bts.jpeg" alt="Memory 4">
+          </div>
+          <p class="caption">Pure Sparkle 🌺✨</p>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-emoji-badge">🧸🎉</div>
+          <div class="photo-frame">
+            <img src="sea.jpeg" alt="Memory 5">
+          </div>
+          <p class="caption">Ocean therapy 💖✨</p>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-emoji-badge">🐼🎉</div>
+          <div class="photo-frame">
+            <img src="image3.jpeg" alt="Memory 6">
+          </div>
+          <p class="caption">Unforgettable Joy💖✨</p>
+        </div>
+      </div>
+
+      <div class="nav-buttons">
+        <button class="nav-btn back-btn" data-back="page-wishes">⬅ Back 🌸</button>
+        <button class="nav-btn next-btn" data-next="page-music">Next: Music 🎵✨</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 4: Interactive Music Player -->
+  <section id="page-music" class="page hidden">
+    <div class="card glass">
+      <div class="header-emojis">🎵🎧✨💖</div>
+      <h1 class="script-title">Pick Your Favorite Vibe 🎶🌸</h1>
+      <p>Select a song below and watch the background emojis transform into magic! ✨👇</p>
+
+      <div class="music-selector-wrapper">
+        <label for="musicSelect" class="visually-hidden">Choose Music 🎵</label>
+        <select id="musicSelect" aria-label="Select background music">
+          <option value="">🎶 -- Choose a Song Track -- 🎶</option>
+          <option value="song1.mp3" data-effect="butterflies">🦋 swim </option>
+          <option value="song2.mp3" data-effect="hearts">❤️ Normal </option>
+          <option value="song3.mp3" data-effect="flowers">🌸 Ae Ajnabees </option>
+          <option value="song4.mp3" data-effect="teddies">🧸 Finding Her </option>
+          <option value="song5.mp3" data-effect="sparkles">✨ Tum Ho Tho </option>
+        </select>
+      </div>
+
+      <div class="audio-container">
+        <audio id="player" controls></audio>
+      </div>
+
+      <div class="decorative-banner">🎼 🎧 💖 🌺 🐼 🧸 💫 🎶</div>
+
+      <div class="nav-buttons">
+        <button class="nav-btn back-btn" data-back="page-photos">⬅ Back 📸</button>
+        <button class="nav-btn next-btn" data-next="page-thankyou">Final Surprise ❤️🎉</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 5: Thank You Page -->
+  <section id="page-thankyou" class="page hidden">
+    <div class="card glass">
+      <div class="header-emojis">🎉🥳✨💖🌸</div>
+      <h1 class="script-title">Thank You For Everything ❤️🥰</h1>
+      
+      <p class="thankyou-msg">
+        Thank you for being such an extraordinarily bright and lovely part of life! 🌸✨<br>
+        <br>i might be irritate you so many times but i dont have any wrong intention behind it.REALLY sorry for that. i know i cant do that all the time but i will try my best to do that. I just want to make you smile and happy always.  🥰💖<br>
+        I hope this little surprise made you smile as much as you make others smile every day! 😊💖
+      </p>
+      
+      <div class="mega-emoji-banner">
+        🧸 🐼 🦋 🌸 ❤️ 🎉 🎊 ✨ 💖 🌺 🎈 💫 🎀 👑
+      </div>
+
+      <div class="nav-buttons">
+        <button class="nav-btn back-btn" data-back="page-music">⬅ Back 🎵</button>
+        <button id="restartBtn" class="nav-btn">Replay Surprise 🔁✨</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- External Linked JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
